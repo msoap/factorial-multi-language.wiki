@@ -1,0 +1,1 @@
+Welcome to the factorial-multi-language wiki!
