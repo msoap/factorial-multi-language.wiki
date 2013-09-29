@@ -1,1 +1,1 @@
-* [Raspberry Pi](/msoap/factorial-multi-language/wiki/RPi)
+* [Raspberry Pi](/msoap/factorial-multi-language/wiki/Raspberry-Pi)
